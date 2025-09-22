@@ -1,0 +1,7 @@
+accelerate>=0.27.0
+easydict>=1.10
+numpy>=1.24
+safetensors>=0.4.3
+torch>=2.1
+transformers>=4.38
+tqdm>=4.66
